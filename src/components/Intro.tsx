@@ -9,7 +9,7 @@ const paragraphs = [
     size: '',
   },
   {
-    text: "For 2+ years I've brought that into product design, with UltraGym for everyday workouts and UltraGym Pro for commercial gyms. My favorite part is the messy middle: untangling people, constraints, and context until the answer feels obvious.",
+    text: "For 3 years I've brought that into product design, with UltraGym for everyday workouts and UltraGym Pro for commercial gyms. My favorite part is the messy middle: untangling people, constraints, and context until the answer feels obvious.",
     weight: 'font-normal',
     size: '',
   },

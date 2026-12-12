@@ -101,19 +101,19 @@ export const designJourney: {
 }[] = [
   {
     company: 'Freelance',
-    title: 'Product & Website Designer',
-    dates: 'Aug – Oct 2026',
+    title: 'Independent Product & Website Designer',
+    dates: 'Aug – Nov 2026',
     year: '2026',
     description:
-      'Designed three client websites end to end — from sitemap and structure to the desktop and mobile visual direction, using conversion principles to sharpen hierarchy, flows and calls to action. The client work is under NDA.',
+      'For Caps Delivery, I owned the end-to-end design of a multi-platform delivery ecosystem — the Customer, Delivery Partner and Restaurant apps — from user flows and wireframes to interactive prototypes and high-fidelity interfaces across mobile and web. For Boco Ventures, I spent two months as a Senior UI/UX Website Designer, turning client requirements into structured digital experiences through iterative design.',
   },
   {
     company: 'Portl Technologies',
-    title: 'Product UI/UX Designer',
+    title: 'Product - UI/UX Designer',
     dates: 'Jan 2025 – Jul 2026',
     year: '2025',
     description:
-      'Worked on experiences across fitness mirrors, wearable interfaces, and mobile products. Most of the focus was on reducing friction during workouts — clearer guidance, faster interactions and making transitions between screens feel more natural during workouts.',
+      'Led UX strategy and 0→1 product design across a connected ecosystem of mobile apps, smart fitness mirrors, connected gym hardware, wearables, analytics and AI-assisted coaching — working directly with leadership, engineering, hardware and AI/ML teams. Most of the focus was on reducing friction during workouts: clearer guidance, faster interactions and transitions that feel natural mid-session. I also built Portl’s design system from scratch.',
     link: 'portl.co',
   },
   {
@@ -122,7 +122,7 @@ export const designJourney: {
     dates: 'Jun – Nov 2024',
     year: '2024',
     description:
-      'Worked on web and mobile products across different industries, often moving between fast iterations, changing requirements, and tight timelines. It pushed me to think beyond individual screens and pay closer attention to flow, hierarchy, and how people actually move through a product.',
+      'Contributed to the end-to-end design of Mind Body Science, a wellness app bringing together fitness and nutrition tracking, mindfulness journaling, meditation and personalised workout recommendations. I designed user flows, wireframes, prototypes and production-ready UI in Figma, contributed to a scalable design system, and worked with developers to keep the build true to the design.',
     link: 'zazz.io',
   },
   {
@@ -131,7 +131,7 @@ export const designJourney: {
     dates: 'Jan – Jun 2023',
     year: '2023',
     description:
-      'Architecture taught me to think in systems. How people enter spaces, where attention naturally moves, what creates friction, and what quietly guides behavior. Those ideas carried over naturally into product design.',
+      'Developed 3D models, visualisations and architectural drawings, and owned the design of a check dam and reservoir feature from concept to detailed drawings. Architecture taught me to think in systems — how people enter spaces, where attention moves, what creates friction — and those ideas carried naturally into product design.',
     link: 'aliensgroup.in',
   },
 ]

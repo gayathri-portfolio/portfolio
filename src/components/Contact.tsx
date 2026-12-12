@@ -26,16 +26,19 @@ export function Contact() {
       <div className="pointer-events-none absolute left-1/2 top-1/3 h-[560px] w-[960px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/10 blur-3xl" />
       <div className="pointer-events-none absolute bottom-0 right-0 h-72 w-72 translate-x-1/4 translate-y-1/4 rounded-full bg-accent-2/10 blur-3xl" />
 
-      <div className="relative flex w-full max-w-4xl flex-col items-center text-center">
+      <div className="relative flex w-full max-w-6xl flex-col items-center text-center">
         <p className="flex items-center gap-2 text-sm font-medium text-text-muted">
           <span aria-hidden className="h-2 w-2 rounded-full bg-accent-2" />
           {profile.availability}
         </p>
+        {/* always two centered lines: the role gets a line of its own, sized by
+            viewport width so it never wraps further, even on small phones */}
         <h2
           id="contact-title"
-          className="mt-4 font-display text-[clamp(2.2rem,6vw,3.9rem)] font-bold leading-[0.98] tracking-tight text-text"
+          className="mt-4 font-display text-[clamp(1.4rem,6.2vw,3.9rem)] font-bold leading-[1.08] tracking-tight text-text"
         >
-          Open to full-time <span className="text-accent">product/UI/UX design roles</span>
+          <span className="block">Open to full-time</span>
+          <span className="block whitespace-nowrap text-accent">Product - UI/UX Designer roles</span>
         </h2>
         <p className="mt-5 max-w-xl text-lg text-text-muted">
           Based in {profile.location}, open to {profile.workModes}.
@@ -113,12 +116,6 @@ export function Contact() {
                   </a>
                 ))}
               </div>
-              <p className="-mt-2 text-xs text-text-muted">
-                Not on Gmail?{' '}
-                <a href={profile.emailHref} className="underline underline-offset-2 transition-colors hover:text-accent">
-                  Open your mail app
-                </a>
-              </p>
             </div>
           </div>
         </motion.div>

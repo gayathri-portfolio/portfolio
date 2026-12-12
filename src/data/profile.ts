@@ -8,8 +8,6 @@ export const profile = {
    * works in any browser, unlike mailto:, which does nothing for visitors
    * with no mail app set up. Opened in a new tab so the portfolio stays. */
   emailCompose: `https://mail.google.com/mail/?view=cm&fs=1&to=gayathrivellaiyan@gmail.com&su=${encodeURIComponent('Hello Gayathri')}`,
-  /** the visitor's own mail app (Outlook, Apple Mail…), offered as a secondary option */
-  emailHref: `mailto:gayathrivellaiyan@gmail.com?subject=${encodeURIComponent('Hello Gayathri')}`,
   phone: '+91-6381652569',
   phoneHref: 'tel:+916381652569',
   linkedin: 'https://www.linkedin.com/in/gayathri-vellaiyan',

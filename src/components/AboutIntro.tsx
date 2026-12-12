@@ -6,8 +6,8 @@ import aboutBgDark from '../assets/about-bg-dark.webp'
 
 const paragraphs = [
   "My architecture background taught me to think in structures, relationships, constraints, and people. Product design gave me a different scale to apply that thinking — where a small interaction can change how someone experiences an entire product.",
-  "For the past 2+ years, I've designed B2C and B2B products end to end, across mobile apps, connected devices, and commercial fitness experiences.",
-  "At Portl Technologies, I worked on UltraGym, UltraGym Pro, and the Portl Studio smart mirror — simplifying complex workflows, shaping new experiences, and designing for both the person using the product and the business behind it.",
+  "For the past 3 years, I've designed B2C and B2B products end to end, across mobile apps, connected devices, and commercial fitness experiences.",
+  "At Portl Technologies, I worked on UltraGym, UltraGym Pro, the Portl Studio smart mirror, and UltraGym's wearable apps for Android and Apple Watch — simplifying complex workflows, shaping new experiences, and designing for both the person using the product and the business behind it.",
 ]
 
 const LINKS = [

@@ -3,11 +3,11 @@ import { motion } from 'framer-motion'
 /** Results from the resume (Portl Technologies, 2025–26). Keep these in step
  * with the resume, and label each one by what it actually measures. */
 const METRICS = [
-  { value: '2.5 → 4.5', label: 'UltraGym NPS, scaled to 5' },
-  { value: '+30%', label: 'UltraGym 60-day retention' },
-  { value: '2,035', label: 'Registered users, 432 monthly active' },
-  { value: '280', label: 'Portl Studio smart mirrors sold' },
-  { value: '~35%', label: 'Faster design delivery with a design system I built from scratch' },
+  { value: '5', label: '0→1 product design' },
+  { value: '5 → 9/10', label: 'UltraGym NPS' },
+  { value: '+30%', label: 'Retention increase' },
+  { value: '2', label: 'Design systems built from scratch' },
+  { value: '2,035 / 432', label: 'Registered users / monthly active users' },
 ]
 
 /** A full-width soft charcoal band with orange numbers and white labels, set
@@ -34,7 +34,7 @@ export function ImpactStrip() {
             // lines up whatever its label's length
             <div
               key={m.label}
-              className={`flex flex-col-reverse justify-end gap-2 ${i === METRICS.length - 1 ? 'col-span-2 lg:col-span-1' : ''}`}
+              className={`flex flex-col-reverse items-center justify-end gap-2 text-center ${i === METRICS.length - 1 ? 'col-span-2 lg:col-span-1' : ''}`}
             >
               <dt className="max-w-[22ch] text-sm leading-snug text-[#f6efe1]/85">{m.label}</dt>
               <dd className="font-serif text-3xl font-semibold tracking-tight text-[#ff9a42] sm:text-4xl">{m.value}</dd>
